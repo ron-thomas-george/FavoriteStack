@@ -1,0 +1,306 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ABBAAA100000000100000001 /* FavoriteStackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBAAA080000000100000001 /* FavoriteStackApp.swift */; };
+		ABBAAA110000000100000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBAAA090000000100000001 /* ContentView.swift */; };
+		ABBAAA120000000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ABBAAA0A0000000100000001 /* Assets.xcassets */; };
+		ABBAAA130000000100000001 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ABBAAA0B0000000100000001 /* Preview Assets.xcassets */; };
+		ABBAAA1B0000000100000001 /* FavoritePhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBAAA1E0000000100000001 /* FavoritePhoto.swift */; };
+		ABBAAA1C0000000100000001 /* PhotoStackViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBAAA1F0000000100000001 /* PhotoStackViewModel.swift */; };
+		ABBAAA1D0000000100000001 /* PhotoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBAAA200000000100000001 /* PhotoCardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		ABBAAA040000000100000001 /* FavoriteStack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FavoriteStack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABBAAA080000000100000001 /* FavoriteStackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteStackApp.swift; sourceTree = "<group>"; };
+		ABBAAA090000000100000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		ABBAAA0A0000000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ABBAAA0B0000000100000001 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		ABBAAA0C0000000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		ABBAAA1E0000000100000001 /* FavoritePhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritePhoto.swift; sourceTree = "<group>"; };
+		ABBAAA1F0000000100000001 /* PhotoStackViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStackViewModel.swift; sourceTree = "<group>"; };
+		ABBAAA200000000100000001 /* PhotoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ABBAAA0F0000000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ABBAAA010000000100000001 = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA020000000100000001 /* FavoriteStack */,
+				ABBAAA030000000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ABBAAA020000000100000001 /* FavoriteStack */ = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA080000000100000001 /* FavoriteStackApp.swift */,
+				ABBAAA090000000100000001 /* ContentView.swift */,
+				ABBAAA1B0000000100000002 /* Models */,
+				ABBAAA1C0000000100000002 /* ViewModels */,
+				ABBAAA1D0000000100000002 /* Views */,
+				ABBAAA0A0000000100000001 /* Assets.xcassets */,
+				ABBAAA070000000100000001 /* Preview Content */,
+				ABBAAA0C0000000100000001 /* Info.plist */,
+			);
+			path = FavoriteStack;
+			sourceTree = "<group>";
+		};
+		ABBAAA030000000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA040000000100000001 /* FavoriteStack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ABBAAA070000000100000001 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA0B0000000100000001 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		ABBAAA1B0000000100000002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA1E0000000100000001 /* FavoritePhoto.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		ABBAAA1C0000000100000002 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA1F0000000100000001 /* PhotoStackViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		ABBAAA1D0000000100000002 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				ABBAAA200000000100000001 /* PhotoCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ABBAAA140000000100000001 /* FavoriteStack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABBAAA180000000100000001 /* Build configuration list for PBXNativeTarget "FavoriteStack" */;
+			buildPhases = (
+				ABBAAA0D0000000100000001 /* Sources */,
+				ABBAAA0F0000000100000001 /* Frameworks */,
+				ABBAAA0E0000000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FavoriteStack;
+			productName = FavoriteStack;
+			productReference = ABBAAA040000000100000001 /* FavoriteStack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ABBAAA000000000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					ABBAAA140000000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = ABBAAA150000000100000001 /* Build configuration list for PBXProject "FavoriteStack" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ABBAAA010000000100000001;
+			productRefGroup = ABBAAA030000000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABBAAA140000000100000001 /* FavoriteStack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ABBAAA0E0000000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABBAAA130000000100000001 /* Preview Assets.xcassets in Resources */,
+				ABBAAA120000000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ABBAAA0D0000000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABBAAA1D0000000100000001 /* PhotoCardView.swift in Sources */,
+				ABBAAA1C0000000100000001 /* PhotoStackViewModel.swift in Sources */,
+				ABBAAA1B0000000100000001 /* FavoritePhoto.swift in Sources */,
+				ABBAAA110000000100000001 /* ContentView.swift in Sources */,
+				ABBAAA100000000100000001 /* FavoriteStackApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		ABBAAA160000000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = (
+					"$(PROJECT_DIR)/FavoriteStack/PreviewContent",
+				);
+				DEVELOPMENT_TEAM = C4UH6JHW5Y;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FavoriteStack/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FavoriteStack;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ABBAAA170000000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = (
+					"FavoriteStack/Preview Content",
+				);
+				DEVELOPMENT_TEAM = C4UH6JHW5Y;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FavoriteStack/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FavoriteStack;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ABBAAA190000000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FavoriteStack;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ABBAAA1A0000000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FavoriteStack;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ABBAAA150000000100000001 /* Build configuration list for PBXProject "FavoriteStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABBAAA190000000100000001 /* Debug */,
+				ABBAAA1A0000000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABBAAA180000000100000001 /* Build configuration list for PBXNativeTarget "FavoriteStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABBAAA160000000100000001 /* Debug */,
+				ABBAAA170000000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ABBAAA000000000100000001 /* Project object */;
+}
